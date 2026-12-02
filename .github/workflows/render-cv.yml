@@ -1,14 +1,8 @@
 name: Render a CV
 on:
-  push:
-    branches:
-      - main
-      - master
-    paths:
-      - "_data/cv.yml"
-      - "assets/rendercv/design.yaml"
-      - "assets/rendercv/locale.yaml"
-      - "assets/rendercv/settings.yaml"
+  # Automatic run on push disabled: the CV PDF comes from Google Drive (see _pages/cv.md),
+  # and _data/cv.yml uses fields for the website that RenderCV's schema rejects.
+  # Run it manually from the Actions tab if ever needed.
   workflow_call:
   workflow_dispatch:
 permissions:

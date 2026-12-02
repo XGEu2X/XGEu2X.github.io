@@ -25,13 +25,17 @@
         {% if include.repo.paper %}
           <p class="repo-card-paper">
             <i class="fa-solid fa-file-lines"></i> Related paper:
-            <a href="{{ include.repo.paper.url }}" rel="external nofollow noopener" target="_blank"><em>{{ include.repo.paper.title }}</em></a>
+            <a href="{{ include.repo.paper.url }}" rel="external nofollow noopener" target="_blank"
+              ><em>{{ include.repo.paper.title }}</em></a
+            >
           </p>
         {% endif %}
         {% if include.repo.thesis %}
           <p class="repo-card-paper">
             <i class="fa-solid fa-graduation-cap"></i> Related thesis:
-            <a href="{{ include.repo.thesis.url }}" rel="external nofollow noopener" target="_blank"><em>{{ include.repo.thesis.title }}</em></a>
+            <a href="{{ include.repo.thesis.url }}" rel="external nofollow noopener" target="_blank"
+              ><em>{{ include.repo.thesis.title }}</em></a
+            >
             {%- if include.repo.thesis.note %} ({{ include.repo.thesis.note }}){% endif %}
           </p>
         {% endif %}
