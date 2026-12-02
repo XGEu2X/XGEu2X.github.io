@@ -1,13 +1,13 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+title: Repositories
+description: Software related to my projects. If something is of your interest, I encourage you to contact me and talk about it.
 nav: true
-nav_order: 4
+nav_order: 3
 ---
 
-{% if site.data.repositories.github_users %}
+{% if site.data.repositories.github_users and site.data.repositories.github_users.size > 0 %}
 
 ## GitHub users
 
@@ -39,9 +39,9 @@ nav_order: 4
 
 ## GitHub Repositories
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+<div class="repo-cards">
   {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
+    {% include repository/repo_card.liquid repo=repo %}
   {% endfor %}
 </div>
 {% endif %}

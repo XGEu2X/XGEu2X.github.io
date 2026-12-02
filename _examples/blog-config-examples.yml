@@ -1,0 +1,23 @@
+# Blog settings from the al-folio template, kept here for reference.
+# They were removed from _config.yml when the sample posts were moved to
+# _examples/blog-posts/. Copy what you need back into _config.yml.
+
+# External sources: show posts published elsewhere (Medium, a newsletter, ...)
+# in your blog, either from an RSS feed or from a list of URLs.
+# Optional: set default categories and tags for posts from each source.
+external_sources:
+  - name: medium.com
+    rss_url: https://medium.com/@al-folio/feed
+    categories: [external-posts]
+    tags: [medium]
+  - name: Google Blog
+    posts:
+      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
+        published_date: 2024-05-14
+    categories: [external-posts]
+    tags: [google]
+
+# Tags and categories listed at the top of the blog page (they should match
+# tags/categories used in your posts' front matter).
+display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"]
+display_categories: ["external-services"]

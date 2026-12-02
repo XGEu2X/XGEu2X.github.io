@@ -3,10 +3,10 @@ layout: cv
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
+nav_order: 1
+cv_pdf: https://drive.google.com/file/d/1xdpkZ1td6X5zzeuXNl6U_Q3CryJCMJUd/view?usp=sharing
 cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
+description: My curriculum vitae. Click the PDF icon to get the full PDF version.
 toc:
   sidebar: left
 ---

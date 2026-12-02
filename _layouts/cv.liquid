@@ -27,6 +27,8 @@ layout: default
           target="_blank"
           rel="noopener noreferrer"
           class="float-right"
+          title="PDF version"
+          aria-label="PDF version"
         >
           <i class="fa-solid fa-file-pdf"></i>
         </a>
@@ -80,7 +82,16 @@ layout: default
               {% if cv.email %}
                 <tr>
                   <td class="p-1 pr-2 font-weight-bold"><b>Email</b></td>
-                  <td class="p-1 pl-2 font-weight-light">{{ cv.email }}</td>
+                  <td class="p-1 pl-2 font-weight-light">
+                    {% comment %}
+                      Email protection: the mailto link is encoded, and the visible address is split
+                      with a <span> around "@" so the plain address never appears in the page source.
+                    {% endcomment %}
+                    {% assign email_parts = cv.email | split: '@' %}
+                    <a href="mailto:{{ cv.email | encode_email }}"
+                      ><i class="fa-solid fa-envelope"></i> {{ email_parts[0] }}<span style="color: inherit !important">&#64;</span>{{ email_parts[1] }}</a
+                    >
+                  </td>
                 </tr>
               {% endif %}
               {% if cv.phone %}
@@ -108,6 +119,25 @@ layout: default
                   </td>
                 </tr>
               {% endif %}
+              {% for profile in cv.social_networks %}
+                {% if profile.url %}
+                  {% case profile.network %}
+                    {% when 'Google Scholar' %}{% assign profile_icon = 'ai ai-google-scholar' %}
+                    {% when 'ORCID' %}{% assign profile_icon = 'ai ai-orcid' %}
+                    {% when 'GitHub' %}{% assign profile_icon = 'fa-brands fa-github' %}
+                    {% when 'LinkedIn' %}{% assign profile_icon = 'fa-brands fa-linkedin' %}
+                    {% else %}{% assign profile_icon = 'fa-solid fa-link' %}
+                  {% endcase %}
+                  <tr>
+                    <td class="p-1 pr-2 font-weight-bold"><b>{{ profile.network }}</b></td>
+                    <td class="p-1 pl-2 font-weight-light">
+                      <a href="{{ profile.url }}" target="_blank" rel="noopener noreferrer"
+                        ><i class="{{ profile_icon }}"></i> {{ profile.label | default: profile.username }}</a
+                      >
+                    </td>
+                  </tr>
+                {% endif %}
+              {% endfor %}
             </table>
           </div>
         {% endif %}

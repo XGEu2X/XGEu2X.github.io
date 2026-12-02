@@ -1,0 +1,44 @@
+{% assign repo_url = 'https://github.com/' | append: include.repo.repo %}
+<div class="card repo-card mb-4">
+  <div class="row no-gutters">
+    <div class="col-md-4 repo-card-img">
+      {% assign img_path = 'assets/img/' | append: include.repo.image %}
+      {%
+        include figure.liquid
+        loading="lazy"
+        path=img_path
+        sizes="(min-width: 768px) 260px, 95vw"
+        alt=include.repo.title
+        class="img-fluid rounded z-depth-1"
+        zoomable=true
+      %}
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h3 class="card-title">
+          <a href="{{ repo_url }}" rel="external nofollow noopener" target="_blank">{{ include.repo.title }}</a>
+        </h3>
+        {% if include.repo.language %}
+          <p class="repo-card-lang"><i class="fa-solid fa-code"></i> {{ include.repo.language }}</p>
+        {% endif %}
+        <p class="card-text">{{ include.repo.description }}</p>
+        {% if include.repo.paper %}
+          <p class="repo-card-paper">
+            <i class="fa-solid fa-file-lines"></i> Related paper:
+            <a href="{{ include.repo.paper.url }}" rel="external nofollow noopener" target="_blank"><em>{{ include.repo.paper.title }}</em></a>
+          </p>
+        {% endif %}
+        {% if include.repo.thesis %}
+          <p class="repo-card-paper">
+            <i class="fa-solid fa-graduation-cap"></i> Related thesis:
+            <a href="{{ include.repo.thesis.url }}" rel="external nofollow noopener" target="_blank"><em>{{ include.repo.thesis.title }}</em></a>
+            {%- if include.repo.thesis.note %} ({{ include.repo.thesis.note }}){% endif %}
+          </p>
+        {% endif %}
+        <a class="btn btn-sm z-depth-0 repo-card-btn" role="button" href="{{ repo_url }}" rel="external nofollow noopener" target="_blank">
+          <i class="fa-brands fa-github"></i> {{ include.repo.repo }}
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

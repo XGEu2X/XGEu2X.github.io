@@ -80,7 +80,7 @@ ul.task-list input[type="checkbox"] {
 
 @media (min-width: 576px) {
   .profile {
-    width: 30%;
+    width: 40%;
 
     .address {
       p {
@@ -258,4 +258,102 @@ ul.task-list input[type="checkbox"] {
 
 .d2h-diff-table {
   position: relative;
+}
+
+// Repository cards (repositories page)
+
+.repo-card {
+  border: 1px solid var(--global-divider-color);
+
+  .repo-card-img {
+    padding: 1.25rem 0 1.25rem 1.25rem;
+
+    figure {
+      margin-bottom: 0;
+    }
+  }
+
+  .card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+
+    a {
+      color: var(--global-text-color);
+    }
+
+    a:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  .repo-card-lang {
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+
+  .repo-card-paper {
+    font-size: 0.9rem;
+  }
+
+  a.repo-card-btn {
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    padding: 0.25rem 1rem;
+
+    &:hover {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .repo-card .repo-card-img {
+    padding: 1.25rem 1.25rem 0 1.25rem;
+  }
+}
+
+// People page (co-author cards)
+
+.person-card {
+  border: 1px solid var(--global-divider-color);
+
+  .person-photo {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .person-photo-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--global-divider-color);
+    color: var(--global-text-color-light);
+    font-size: 3rem;
+  }
+
+  .person-name {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+    color: var(--global-text-color);
+  }
+
+  .person-affiliation {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .person-link {
+    font-size: 0.9rem;
+  }
 }

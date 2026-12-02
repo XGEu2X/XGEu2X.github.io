@@ -1,14 +1,81 @@
-github_users:
-  - torvalds
-  - alshedivat
+# GitHub users section on the repositories page: hidden (empty list).
+# To show your GitHub profile card again, use:  github_users: [XGEu2X]
+github_users: []
 
-repo_description_lines_max: 2
-
+# Repositories shown as cards on the repositories page, in this order.
+# Fields:
+#   repo        GitHub "owner/name" (used for the link)
+#   title       Card title
+#   description Short summary shown on the card
+#   image       Path under assets/img/ (replace placeholder.png with a real screenshot/figure)
+#   language    Main language / tools, shown as a small tag
+#   paper       (optional) related publication: title + url
+#   thesis      (optional) related thesis: title + url (+ optional note)
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - repo: XGEu2X/TilingSquare
+    title: Tiling the Square
+    description: >-
+      Computer-assisted proof that a square divided into seven or nine congruent convex
+      polygons must be tiled by rectangles. Jupyter notebooks load planar graphs generated
+      by plantri, filter them with the combinatorial conditions from the paper, and run a
+      parallel depth-first search, with step-by-step "proof" notebooks that explain what the
+      search does for a given graph. Variants for rectangles and equiangular pieces are included.
+    image: publication_preview/dissecting-square.jpg
+    language: Python · Jupyter · plantri
+    paper:
+      title: Dissecting the square into seven or nine congruent parts
+      url: https://doi.org/10.1016/j.disc.2022.112800
+
+  - repo: XGEu2X/Grunbaum-3d-Partitions
+    title: Orthogonal Grünbaum Partitions in 3D
+    description: >-
+      A SageMath notebook implementing the algorithm that decides whether a finite set of
+      points in ℝ³ can be split evenly by three mutually orthogonal planes. Call
+      find_partition on a point set to get an orthogonal equipartition (or an empty list),
+      with helpers to generate random point sets, points on the moment curve, and to print
+      the resulting planes.
+    image: publication_preview/grunbaum3d.png
+    language: SageMath · Jupyter
+    paper:
+      title: On the orthogonal Grünbaum partition problem in dimension three
+      url: https://doi.org/10.1016/j.comgeo.2024.102149
+
+  - repo: XGEu2X/GraphDynamicSpreading
+    title: Graph Dynamic Spreading
+    description: >-
+      Python and SageMath code for the case checks and counterexample searches behind a
+      graph-based cellular-automaton model of HIV infection. One notebook computes the
+      extinction values of every connected graph on up to 9 vertices and classifies them by
+      number of extinction intervals; another computes extinction times for flag graphs to
+      verify Theorem 2.9.
+    image: publication_preview/extinction-virus.jpg
+    language: Python · SageMath · Jupyter
+    paper:
+      title: Extinction thresholds in a graph-based model of HIV infection dynamics
+      url: https://arxiv.org/abs/2608.00340
+
+  - repo: XGEu2X/Hearthstone-DeckFinder
+    title: Hearthstone DeckFinder
+    description: >-
+      C++ software that searches for strong Hearthstone decks, or rates a given one, from
+      your card collection and match statistics (HearthstoneJSON card data and
+      Collect-O-Bot results). Built with CMake and tested with GCC on Linux and MSVC on
+      Windows.
+    image: repositories/hearthstone.jpg
+    language: C++ · CMake
+    thesis:
+      title: Optimización en la elección de mazos en juegos de cartas coleccionables
+      url: http://bibliotecavirtual.dgb.umich.mx:8083/xmlui/handle/DGB_UMICH/1253
+      note: MSc thesis, 2019
+
+  - repo: XGEu2X/Hearthstone-DeckFinder-GUI
+    title: Hearthstone DeckFinder GUI
+    description: >-
+      A Qt desktop interface for Hearthstone DeckFinder, so the deck search can be
+      configured and run from a graphical window instead of the command line.
+    image: repositories/hearthstone.jpg
+    language: C++ · Qt
+    thesis:
+      title: Optimización en la elección de mazos en juegos de cartas coleccionables
+      url: http://bibliotecavirtual.dgb.umich.mx:8083/xmlui/handle/DGB_UMICH/1253
+      note: MSc thesis, 2019
