@@ -1,17 +1,21 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-30'
 papers:
   QoJCYK0AAAAJ:2osOgNQ5qMEC:
     citations: 3
     title: "On the orthogonal Gr\xFCnbaum partition problem in dimension three"
     year: '2025'
   QoJCYK0AAAAJ:Tyk-4Ss8FVUC:
-    citations: 2
+    citations: 3
     title: Total orders realizable as the distances between two sets of points
     year: '2026'
   QoJCYK0AAAAJ:W7OEmFMy1HYC:
     citations: 0
     title: Extinction thresholds in a graph-based model of HIV infection dynamics
+    year: '2026'
+  QoJCYK0AAAAJ:WF5omc3nYNoC:
+    citations: 0
+    title: On -Crossing-Free Partition Graphs
     year: '2026'
   QoJCYK0AAAAJ:Y0pCki6q_DkC:
     citations: 0
@@ -22,7 +26,7 @@ papers:
     title: "M\xE9todos computacionales en geometr\xEDa discreta"
     year: '2026'
   QoJCYK0AAAAJ:u-x6o8ySG0sC:
-    citations: 6
+    citations: 7
     title: Dissecting the square into seven or nine congruent parts
     year: '2022'
   QoJCYK0AAAAJ:zYLM7Y9cAGgC:
