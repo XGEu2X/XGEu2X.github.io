@@ -39,8 +39,14 @@
     li {
       margin-bottom: 1rem;
 
+      // Same 4:3 frame for every preview; the whole image is fitted inside, uncropped
       .preview {
         display: inline-block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-fit: contain;
+        background-color: #fff;
       }
 
       .abbr {
